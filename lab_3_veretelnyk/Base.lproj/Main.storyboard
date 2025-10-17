@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="lab_3_veretelnyk" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="86r-3w-abg">
+                                <rect key="frame" x="123" y="409" width="146" height="34"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="vmh-Gq-pzP">
+                                <rect key="frame" x="159" y="549.66666666666663" width="75" height="35"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Button"/>
+                            </button>
+                            <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" on="YES" translatesAutoresizingMaskIntoConstraints="NO" id="EBx-rf-fD0">
+                                <rect key="frame" x="220" y="471" width="51" height="31"/>
+                            </switch>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dwe-uC-SgF">
+                                <rect key="frame" x="123.00000000000001" y="476" width="41.666666666666671" height="20.666666666666686"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="dogClose" translatesAutoresizingMaskIntoConstraints="NO" id="nHq-dS-bp1">
+                                <rect key="frame" x="30" y="158" width="333" height="200"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="200" id="kPv-vJ-7nD"/>
+                                </constraints>
+                            </imageView>
+                            <pickerView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ftk-xe-oOk">
+                                <rect key="frame" x="46" y="643" width="300" height="150"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="150" id="j5v-lJ-iHe"/>
+                                </constraints>
+                            </pickerView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="vmh-Gq-pzP" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leadingMargin" constant="143" id="4Nb-E3-DlN"/>
+                            <constraint firstAttribute="trailingMargin" secondItem="86r-3w-abg" secondAttribute="trailing" constant="108" id="6yf-Eb-lYe"/>
+                            <constraint firstItem="EBx-rf-fD0" firstAttribute="top" secondItem="86r-3w-abg" secondAttribute="bottom" constant="28" id="D39-9g-T8y"/>
+                            <constraint firstAttribute="trailingMargin" secondItem="EBx-rf-fD0" secondAttribute="trailing" constant="108" id="DJF-eH-How"/>
+                            <constraint firstItem="nHq-dS-bp1" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leadingMargin" constant="14" id="FhR-x6-jlR"/>
+                            <constraint firstItem="vmh-Gq-pzP" firstAttribute="top" secondItem="dwe-uC-SgF" secondAttribute="bottom" constant="53.000000000000057" id="GIV-bg-PDc"/>
+                            <constraint firstItem="EBx-rf-fD0" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="dwe-uC-SgF" secondAttribute="trailing" constant="30" id="NjV-Jm-3ld"/>
+                            <constraint firstItem="86r-3w-abg" firstAttribute="top" secondItem="nHq-dS-bp1" secondAttribute="bottom" constant="51" id="QZz-I4-jxm"/>
+                            <constraint firstAttribute="trailingMargin" secondItem="ftk-xe-oOk" secondAttribute="trailing" constant="31" id="Rbd-Od-WJb"/>
+                            <constraint firstAttribute="trailingMargin" secondItem="vmh-Gq-pzP" secondAttribute="trailing" constant="143" id="VJT-Ju-O74"/>
+                            <constraint firstAttribute="trailingMargin" secondItem="nHq-dS-bp1" secondAttribute="trailing" constant="14" id="ZRl-du-lMK"/>
+                            <constraint firstItem="86r-3w-abg" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leadingMargin" constant="107" id="c0N-bI-ayY"/>
+                            <constraint firstItem="dwe-uC-SgF" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leadingMargin" constant="107" id="c0o-Zd-lra"/>
+                            <constraint firstItem="dwe-uC-SgF" firstAttribute="top" secondItem="86r-3w-abg" secondAttribute="bottom" constant="33" id="ge7-7U-SCd"/>
+                            <constraint firstItem="vmh-Gq-pzP" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leadingMargin" constant="143" id="hNb-zW-Agl"/>
+                            <constraint firstItem="nHq-dS-bp1" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="topMargin" constant="99" id="hOB-Hw-Wao"/>
+                            <constraint firstAttribute="trailingMargin" secondItem="vmh-Gq-pzP" secondAttribute="trailing" constant="143" id="m1Y-AS-3UA"/>
+                            <constraint firstItem="ftk-xe-oOk" firstAttribute="top" secondItem="vmh-Gq-pzP" secondAttribute="bottom" constant="58.666666666666629" id="nae-eE-dTD"/>
+                            <constraint firstItem="ftk-xe-oOk" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leadingMargin" constant="30" id="sqt-i2-rrn"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="pick" destination="ftk-xe-oOk" id="Z7u-PU-QrO"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="32.824427480916029" y="-34.507042253521128"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="dogClose" width="245.33332824707031" height="327"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
